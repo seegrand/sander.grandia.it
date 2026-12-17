@@ -19,7 +19,7 @@ $age = $d2->diff($d1)->y;
             </div>
             <div class="col-lg-7 col-lg-offset-0 col-md-8 col-md-offset-2 col-xs-10 col-xs-offset-1 about-text">
                 <p>
-                    ...there was a <?=$age?> years old man from The Netherlands who was determined to undo the world of all bugs. 🪲
+                    ...there was a <?=$age?> year old man from The Netherlands who was determined to undo the world of all bugs. 🪲
                 </p>
                 <p>
                     He graduated with honors from the 🎓 HBO bachelor software engineering from the Avans University in 2018.

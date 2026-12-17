@@ -18,7 +18,7 @@
         @include('home.skills.platform')
         @include('home.skills.tool')
         @include('home.portfolio')
-        @include('home.contact')
+{{--        @include('home.contact')--}}
         @include('home.footer')
         @include('home.portfolio_modals')
     </body>
